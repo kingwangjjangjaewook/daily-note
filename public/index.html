@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Note | 하루의 기록</title>
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="brand-icon">✦</span><div>Daily Note<small>하루의 기록</small></div></div><span class="muted">학교 과제용</span></header>
+<main>
+<section id="journal">
+<div class="hero"><div><div class="eyebrow">DAILY JOURNAL</div><h1>오늘은 어떤 하루였나요?</h1><p class="muted">평범한 순간도 기록하면 특별한 기억이 됩니다.</p></div><button id="new" class="primary">＋ 새 일기 쓰기</button></div>
+<p class="notice">공개 시연용 일기장입니다. 개인정보나 실제 사생활 기록은 입력하지 마세요.</p>
+<div class="workspace"><section class="panel list-panel"><div class="section-head"><h2>나의 일기 <span id="count" class="count">0</span></h2></div><input id="search" type="search" placeholder="제목, 내용 검색..." aria-label="일기 검색"><p id="list-error" class="error" role="alert"></p><div id="entries"></div></section>
+<section class="panel editor"><div id="empty"><div class="empty-icon">✎</div><h2>기록을 시작해 보세요</h2><p class="muted">왼쪽에서 일기를 선택하거나 새로운 일기를 작성해 보세요.</p></div>
+<form id="entry-form" hidden><div class="section-head"><h2 id="form-heading">새 일기</h2><button id="close" class="secondary" type="button">닫기</button></div><div class="fields"><label>날짜<input id="date" type="date" required></label><label>오늘의 기분<select id="mood"><option>좋음</option><option selected>평온</option><option>보통</option><option>힘듦</option><option>슬픔</option></select></label></div><label>제목<input id="title" required maxlength="100" placeholder="하루의 제목을 적어보세요"></label><label>내용<textarea id="content" required maxlength="10000" rows="12" placeholder="오늘 있었던 일을 자유롭게 기록해 보세요."></textarea></label><div class="actions"><button id="delete" class="danger" type="button" hidden>삭제하기</button><button class="primary" id="save" type="submit">저장하기</button></div><p id="form-error" class="error" role="alert"></p></form>
+</section></div></section>
+<p id="status" role="status"></p>
+</main><footer>Daily Note · 나를 위한 작은 기록</footer>
+</body></html>
